@@ -1,0 +1,85 @@
+/* CSS ESSENCIAL — baseado somente no que aparece no seu HTML */
+
+/* Importa a fonte Cabin do Google Fonts com pesos 400 (normal) e 700 (negrito) */
+@import url('https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&display=swap');
+
+/* Reset básico para todos os elementos */
+* {
+    margin: 0;          /* Remove margens padrão */
+    padding: 0;         /* Remove preenchimentos padrão */
+    box-sizing: border-box; /* Faz com que padding e border sejam incluídos na largura/altura total */
+}
+
+/* Estilos para o corpo da página */
+body {
+    background-color: #F4F0EA;  /* Cor de fundo bege/clara */
+    font-family: "Cabin", sans-serif; /* Define a fonte principal */
+    color: #331F19;     /* Cor do texto marrom escuro */
+}
+
+/* Estilos para o cabeçalho */
+header {
+    text-align: center;     /* Centraliza o conteúdo */
+    padding: 2rem;          /* Espaçamento interno de 2 unidades relativas */
+    background-color: #331F19;  /* Fundo marrom escuro */
+    color: #F4F0EA;        /* Texto na cor bege/clara */
+}
+
+/* Estilos para imagens dentro do header */
+header img {
+    width: 150px;           /* Largura fixa de 150px */
+    border-radius: 6px;     /* Cantos arredondados suaves */
+    margin: 1rem 0;         /* Margem de 1rem acima e abaixo */
+}
+
+/* Estilos para o conteúdo principal */
+main {
+    padding: 2rem;          /* Espaçamento interno */
+    display: flex;          /* Ativa flexbox para layout */
+    flex-direction: column; /* Organiza os filhos em coluna */
+    gap: 2rem;             /* Espaço de 2rem entre os elementos filhos */
+}
+
+/* Estilos para títulos de nível 2 */
+h2 {
+    font-size: 1.4rem;      /* Tamanho de fonte aumentado */
+    color: #331F19;         /* Cor marrom escuro */
+}
+
+/* Estilos para parágrafos dentro de sections */
+section p {
+    line-height: 1.6;       /* Altura da linha para melhor legibilidade */
+}
+
+/* Estilos para o rodapé */
+footer {
+    background-color: #331F19;  /* Fundo marrom escuro */
+    color: #F4F0EA;        /* Texto na cor bege/clara */
+    text-align: center;     /* Centraliza o conteúdo */
+    padding: 2rem;          /* Espaçamento interno */
+    margin-top: 2rem;       /* Margem superior para separar do conteúdo */
+}
+
+/* Estilos para links no rodapé */
+footer a {
+    color: #CCD595;         /* Cor verde clara para links */
+    text-decoration: none;  /* Remove sublinhado padrão */
+}
+
+/* Efeito hover para links no rodapé */
+footer a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+/* Estilos para lista de navegação */
+nav ul {
+    list-style: none;       /* Remove marcadores da lista */
+    padding: 0;             /* Remove preenchimento padrão */
+    margin-top: 1rem;       /* Margem superior para separar do conteúdo acima */
+}
+
+/* Estilos para itens da lista de navegação */
+nav li {
+    display: inline;        /* Exibe os itens em linha (horizontal) */
+    margin: 0 10px;         /* Margem lateral de 10px entre os itens */
+}
