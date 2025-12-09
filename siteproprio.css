@@ -1,0 +1,144 @@
+/* CSS ESSENCIAL — baseado somente no que aparece no seu HTML */
+
+/* Importa a fonte Cabin do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&display=swap');
+
+/* Remove margem e padding de todos os elementos e ajusta o tamanho com box-sizing */
+* {
+    margin: 0;               /* Remove margens padrão */
+    padding: 0;              /* Remove espaçamentos padrão */
+    box-sizing: border-box;  /* Inclui bordas no cálculo do tamanho */
+}
+
+/* Estilização geral do corpo da página */
+body {
+    background-color: #F4F0EA;      /* Cor de fundo clara */
+    font-family: "Cabin", sans-serif; /* Aplica a fonte importada */
+    color: #798252;                 /* Cor padrão do texto */
+    font-weight: 700;               /* Deixa o texto mais espesso */
+}
+
+/* Estilo do cabeçalho */
+header {
+    text-align: center;        /* Centraliza o conteúdo */
+    padding: 2rem;             /* Espaçamento interno */
+    background-color: #331F19; /* Fundo marrom escuro */
+    color: #F4F0EA;            /* Texto claro */
+}
+
+/* Estilo da imagem dentro do header */
+header img {
+    width: 150px;       /* Largura fixa */
+    border-radius: 6px; /* Bordas arredondadas */
+    margin: 1rem 0;     /* Espaço acima e abaixo */
+}
+
+/* Área principal do site */
+main {
+    padding: 2rem;             /* Espaçamento interno */
+    display: flex;             /* Organiza em flexbox */
+    flex-direction: column;    /* Itens em coluna */
+    gap: 2rem;                 /* Espaço entre as seções */
+}
+
+/* Cada seção do conteúdo */
+section{
+  display: flex;              /* Usa flexbox */
+  flex-direction: column;     /* Elementos ficam um em cima do outro */
+  gap: 1rem;                  /* Espaçamento entre os itens */
+}
+
+/* Títulos das seções */
+h2 {
+    font-size: 1.4rem;        /* Tamanho maior para destaque */
+    color: #331F19;           /* Cor marrom escura */
+}
+
+/* Estilo dos inputs tipo rádio e checkbox (tem erro de digitação no código original) */
+input[type"radio"], input[type="chekbox"] {
+  accent-color: #CCD595;     /* Cor personalizada do marcador */
+}
+
+/* Estilo dos campos de texto */
+input[type="text"] {
+  width: 100%;               /* Ocupa toda a largura */
+  padding: 0.6rem;           /* Espaço interno */
+  border: 2px solid #CCD595; /* Borda verde clara */
+  outline: none;             /* Remove contorno ao clicar */
+  border-radius: 5px;        /* Bordas arredondadas */
+  background-color: transparent; /* Fundo transparente */
+}
+
+/* Estilo do texto placeholder */
+input::placeholder {
+  color:#CBBBA7;             /* Cor suave para o placeholder */
+}
+
+/* Estilo dos parágrafos dentro das seções */
+section p {
+    line-height: 1.6;        /* Aumenta o espaçamento entre linhas */
+}
+
+/* Agrupamento de informações do formulário */
+fieldset {
+    border: 2px solid #CCD595; /* Borda verde clara */
+    border-radius: 5px;        /* Cantos arredondados */
+    padding: 1rem;             /* Espaçamento interno */
+}
+
+/* Título do fieldset */
+legend {
+    color: #331F19;       /* Cor marrom escura */
+    padding: 0 0.5rem;    /* Pequeno espaço lateral */
+}
+
+/* Área de texto do formulário */
+textarea {
+    outline: none;               /* Remove contorno */
+    border-radius: 5px;          /* Cantos arredondados */
+    border: 2px solid #CCD595;   /* Borda verde clara */
+    background-color: transparent; /* Fundo transparente */
+}
+
+/* Estilo do botão */
+button {
+    background-color: #CCD595; /* Fundo verde claro */
+    border: none;              /* Remove borda padrão */
+    padding: 0.8rem;           /* Espaçamento interno */
+    color: #331F19;            /* Texto marrom escuro */
+    border-radius: 5px;        /* Bordas arredondadas */
+    cursor: pointer;           /* Muda o cursor ao passar o mouse */
+}
+
+/* Rodapé do site */
+footer {
+    background-color: #331F19; /* Fundo escuro */
+    color: #F4F0EA;            /* Texto claro */
+    text-align: center;        /* Centraliza o texto */
+    padding: 2rem;             /* Espaçamento interno */
+    margin-top: 2rem;          /* Espaço acima do footer */
+}
+
+/* Links do rodapé */
+footer a {
+    color: #CCD595;            /* Cor verde clara */
+    text-decoration: none;     /* Remove sublinhado */
+}
+
+/* Efeito ao passar o mouse sobre o link */
+footer a:hover {
+    text-decoration: underline; /* Adiciona sublinhado */
+}
+
+/* Lista do menu do rodapé */
+nav ul {
+    list-style: none;  /* Remove as bolinhas da lista */
+    padding: 0;        /* Remove espaçamento interno */
+    margin-top: 1rem;  /* Espaço acima da lista */
+}
+
+/* Itens do menu */
+nav li {
+    display: inline;    /* Coloca um ao lado do outro */
+    margin: 0 10px;     /* Espaço entre os itens */
+}
